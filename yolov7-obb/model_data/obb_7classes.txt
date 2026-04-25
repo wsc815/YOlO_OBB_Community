@@ -1,0 +1,7 @@
+broadleaf_weed
+grass_weed
+sedge_weed
+hzbokchoy
+lettuce
+spinach
+chrysanthemum

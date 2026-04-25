@@ -1,0 +1,25 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Environments
+.env
+.venv/
+env/
+venv/
+
+# Common experiment outputs
+**/runs/
+**/outputs/
+**/log/
+**/logs/
+
+# Model artifacts
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Temporary files
+*.log
+.DS_Store
